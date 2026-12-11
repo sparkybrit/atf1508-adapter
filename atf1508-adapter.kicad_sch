@@ -6,7 +6,7 @@
 	(paper "A3")
 	(title_block
 		(title "ATF1508AS Breadboard Adapter")
-		(rev "0.1")
+		(rev "0.2")
 	)
 	(lib_symbols
 		(symbol "Connector:Screw_Terminal_01x02"

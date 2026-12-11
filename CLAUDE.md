@@ -25,7 +25,7 @@ The rest below was Claude's proposal, above all the 2 × 50 pin-for-pin headers.
 
 GitHub: <https://github.com/sparkybrit/atf1508-adapter>, printed on the front
 silkscreen. Revisions are annotated tags named for the `Rev` in the PCB title block
-(`v0.1` is the first), as on the ATF1504 board. **Commit only with KiCad closed.**
+(`v0.1` is the first; `v0.2` added the outer GND fills), as on the ATF1504 board. **Commit only with KiCad closed.**
 
 ## Files
 
@@ -64,6 +64,10 @@ well as on J5. Nets are `/P<pin>`, the JTAG ones `/P4_TDI` and so on.
   (43.18 mm, 1.7 in, apart), pads 1.27 mm from the edges, pin 1 at x 101.27.
 - 4-layer stackup: `F.Cu` / `In1.Cu` (GND plane) / `In2.Cu` (+5V plane) / `B.Cu`, 1.6 mm.
   The planes are zones over the whole board, unbroken except by vias and header pins.
+- **GND fills on `F.Cu` and `B.Cu`** (rev 0.2, asked for by Graeme 2026-12-11), with
+  `../nvram-adapter`'s settings: 0.25 mm clearance, thermal reliefs (0.3 mm gap, 0.4 mm
+  spokes), islands always removed. They fill between the tracks, so the bottom one is
+  in strips; the routing was not changed for them.
 - Rules: 0.2 mm tracks, 0.15 mm clearance, vias 0.6/0.3, 0.3 mm copper to edge.
 - **Power fan-out is placed by hand, and locked**: each of U1's 16 supply pins has a
   0.25 mm stub to its own via just inside the pad ring, and each of C1–C8 has a via at
@@ -80,7 +84,7 @@ well as on J5. Nets are `/P<pin>`, the JTAG ones `/P4_TDI` and so on.
 - Silkscreen, top only: a name at every header pin in 1.524 mm text (the pin number,
   `GND`, `+5V`, or number/name as `62/TCK`, `87/GCLK1`); title, repo URL and revision 0.8 mm bold;
   references 1.0 mm. The references of J1–J4 and C1–C8 are hidden.
-- Revision comes from the PCB title block (`${REVISION}`, now `0.1`); `${GIT_REV}` is
+- Revision comes from the PCB title block (`${REVISION}`, now `0.2`); `${GIT_REV}` is
   empty in the project and set by `scripts/release-gerbers.sh` at export.
 
 ## Reference documents
