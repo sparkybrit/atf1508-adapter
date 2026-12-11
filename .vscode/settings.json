@@ -1,0 +1,8 @@
+{
+  // .history/ is KiCad's local-history autosave repo, not project history.
+  // Stop VS Code's Git extension from listing it as a second repository.
+  "git.repositoryScanIgnoredFolders": [
+    "node_modules",
+    ".history"
+  ]
+}

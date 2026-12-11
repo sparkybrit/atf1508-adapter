@@ -1,0 +1,19 @@
+# KiCad's own local-history repo — autosave snapshots, not project history
+.history/
+
+# Local UI state (window layout, last zoom) — noisy, per-machine
+*.kicad_prl
+
+# KiCad caches and backups
+*-backups/
+fp-info-cache
+*.bak
+*~
+_autosave-*
+
+# Editor lock files (present only while KiCad is open)
+*.lck
+
+# macOS
+.DS_Store
+fab/

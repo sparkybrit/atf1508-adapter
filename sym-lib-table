@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "atf1508-adapter")(type "KiCad")(uri "${KIPRJMOD}/lib/atf1508-adapter.kicad_sym")(options "")(descr "ATF1508AS in the 100-lead TQFP"))
+)
