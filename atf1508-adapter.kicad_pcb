@@ -6341,6 +6341,18 @@
 			)
 		)
 	)
+	(gr_text "(c) Graeme Harker, 2026"
+		(at 186 127 0)
+		(layer "F.SilkS")
+		(uuid "978689d6-7d6f-4ffd-b5f5-b4706e0692a1")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.16)
+				(bold yes)
+			)
+		)
+	)
 	(gr_text "+5V"
 		(at 105.6 116.1 0)
 		(layer "F.SilkS")

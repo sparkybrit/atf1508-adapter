@@ -82,7 +82,7 @@ well as on J5. Nets are `/P<pin>`, the JTAG ones `/P4_TDI` and so on.
   `F.Cu` and `B.Cu`, 126 vias in all, none in a pad. `B.Cu`'s neighbouring plane is
   +5V, not GND.
 - Silkscreen, top only: a name at every header pin in 1.524 mm text (the pin number,
-  `GND`, `+5V`, or number/name as `62/TCK`, `87/GCLK1`); title, repo URL and revision 0.8 mm bold;
+  `GND`, `+5V`, or number/name as `62/TCK`, `87/GCLK1`); title, repo URL, revision and copyright line 0.8 mm bold;
   references 1.0 mm. The references of J1–J4 and C1–C8 are hidden.
 - Revision comes from the PCB title block (`${REVISION}`, now `0.2`); `${GIT_REV}` is
   empty in the project and set by `scripts/release-gerbers.sh` at export.
